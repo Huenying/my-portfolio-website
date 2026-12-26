@@ -13,7 +13,7 @@ const EXPERIENCES = [
   },
   {
     year: "2024",
-    title: "Executive Assistant III",
+    title: "HKSAR Government Summer Internship",
     company: "WFSFAA Government Department",
     description: "",
     icon: "💼",

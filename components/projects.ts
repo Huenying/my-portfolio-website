@@ -1,6 +1,7 @@
 export const CATEGORIES = [
-  { id: "claude-code", label: "Claude Code" },
+  { id: "final-year", label: "Final Year Project" },
   { id: "hackathon", label: "Hackathon Competition" },
+  { id: "claude-code", label: "Claude Code" },
   { id: "coursework", label: "Coursework" },
 ] as const;
 
@@ -46,6 +47,41 @@ export interface Project {
 }
 
 export const PROJECTS: Project[] = [
+  // ── Final Year Project ─────────────────────────────────────────────────
+  {
+    id: 10,
+    title:
+      "MemoryMate: Voice-Enabled RAG Assistant for Elderly Cognitive Health",
+    category: "final-year",
+    description:
+      "Voice-enabled RAG assistant for elderly cognitive care — safe routing, on-device retrieval, and adaptive memory training.",
+    image: "🎙️",
+    tags: ["RAG", "Whisper", "ChromaDB", "LLM Orchestration", "Python"],
+    color: "from-[#4F7C8A]/20 to-[#3A5F6B]/10",
+    borderColor: "border-[#4F7C8A]/30",
+    cover: { src: img("p10-cover.png"), caption: "MemoryMate" },
+    details: {
+      role: "Developer",
+      duration: "Sept 2026 - Dec 2026",
+      highlights: [
+        {
+          text: "Developed MemoryMate, a voice-enabled RAG assistant for elderly cognitive care, featuring a dual-mode architecture (chatting and memory training) with a local Whisper STT/TTS, LLM orchestration, ChromaDB for secure, on-device memory retrieval.",
+          images: [
+            { src: img("p10-overview.png"), caption: "Overview of MemoryMate" },
+          ],
+        },
+        {
+          text: "Engineered a safety-critical intent router and RAG pipeline achieving 100% accuracy in safety/crisis detection and 96.67% true abstention on unanswerable queries, effectively eliminating LLM hallucinations through evidence-grounded responses.",
+        },
+        {
+          text: "Implemented an adaptive memory training system with LLM-based question generation, hybrid answer evaluation, and a three-tier hint system, validated through rigorous offline-vs-live ablation testing with 100% evaluator agreement and 100% Hit@5 retrieval accuracy.",
+        },
+      ],
+      outcome:
+        "Delivered a validated MemoryMate prototype with safe routing, accurate retrieval and hallucination-resistant & evidence-based RAG responses.",
+    },
+  },
+
   // ── Hackathon Competition ──────────────────────────────────────────────
   {
     id: 1,

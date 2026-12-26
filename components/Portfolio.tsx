@@ -11,6 +11,7 @@ type TabId = "all" | CategoryId;
 
 /** Shortened labels for the compact tab bar (full labels live on the cards). */
 const TAB_LABELS: Record<CategoryId, string> = {
+  "final-year": "Final Year Project",
   "claude-code": "Claude Code",
   hackathon: "Hackathon",
   coursework: "Coursework",
